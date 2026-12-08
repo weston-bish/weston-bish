@@ -1,16 +1,19 @@
-## Hello 👋 I'm Weston
+## Hi, I'm Weston 👋
 
-<!--
-**weston-bish/weston-bish** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Science graduate working toward a career in Backend Software Engineering.
 
-Here are some ideas to get you started:
+After taking some time away from coding, I'm getting back into development with a focus on strengthening my fundamentals, improving my problem-solving abilities, and building practical projects that demonstrate my skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🎯 What I'm Focused On
+Refreshing core Computer Science and programming fundamentals
+Strengthening my understanding of data structures and algorithms
+Learning and applying backend development concepts
+Building 2–3 projects focused on real-world problems
+Writing clean, maintainable, and well-documented code
+## 💻 Interests
+Backend Development
+REST APIs & System Design
+Databases & Data Modeling
+Software Engineering Best Practices
+## 🚀 Current Goal
+Preparing for opportunities as a Backend Software Engineer by consistently learning, building, and improving.
